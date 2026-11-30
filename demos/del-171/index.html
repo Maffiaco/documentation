@@ -68,6 +68,36 @@
   <body>
     <div class="content">
       <h2>Sprint DEL-171</h2>
+<h3>[QH] 🚀 [POS] Freemium UI merged to master</h3>
+<ul>
+<li>Merged the redesigned shift screens, booking edit form, tables page and floor plan editor, all behind pos_ui_v2.</li>
+<li>Fixed bugs from QC: booking end time is kept when saving another field, move and merge table need a picked booking, the old booking form checks emails and end times as before.</li>
+<li>Translated the login, counter and shift report texts.</li>
+</ul>
+<h3>[QH] 🚀 [POS] Lock down bookings, table layouts, refunds and shifts</h3>
+<ul>
+<li>Booking changes only touch bookings at the current location.</li>
+<li>Only managers can edit table layouts, refund payments and close shifts. The server checks it, not only the UI.</li>
+<li>Wrong manager confirm codes are capped, and deactivated managers can no longer confirm.</li>
+</ul>
+<h3>[QH] [POS] Booking detail in the full POS design</h3>
+<ul>
+<li>Rebuilt the booking detail from the full POS Figma, behind pos_ui_v2: status menu, overview, more info, invoice tab, empty cart and add food.</li>
+<li>New QR order ticket and print modal, with loading and error states.</li>
+<li>Checked against the Freemium design: Freemium hides invoices and receipt numbers, deposit stays on every plan.</li>
+<li>On staging for QC.</li>
+</ul>
+<h3>[QH] [POS] Checked the close shift issue on 20/11</h3>
+<ul>
+<li>Looked into why a store's POS could not close the shift and log in again at 00:54.</li>
+<li>Reproduced the same hang locally with an invalid login cookie. The root cause is not confirmed yet.</li>
+</ul>
+<h3>[QH] [Freemium] Emails sent as Norra</h3>
+<ul>
+<li>Sign-up verification, password reset and the ops digest emails now come from Norra instead of Deliany.</li>
+<li>On staging, waiting for the Norra email domain check before going live.</li>
+</ul>
+<hr>
 <h3>[VuNH] <a href="https://deliany.youtrack.cloud/issue/DELIANY-3451">DELIANY-3451</a> Feature Packages Management</h3>
 <ul>
 <li>
