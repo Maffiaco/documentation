@@ -68,6 +68,48 @@
   <body>
     <div class="content">
       <h2>Sprint DEL-172</h2>
+<hr>
+<h3>[TP] <a href="https://deliany.youtrack.cloud/issue/DELIANY-3479">DELIANY-3479</a> [Improvement][POS] Reliable, readable and lightweight real-time new-order notifications</h3>
+<ul>
+<li>[x] New orders, bookings and QR items ring and show a notice on every POS page (classic and new UI)</li>
+<li>[x] When the browser blocks sound, the POS shows a hint; one tap unlocks sound and stops the alarm in every tab</li>
+<li>[x] Connection lost warning after 5s, a &quot;connection restored&quot; notice, and missed orders are fetched again after reconnecting or waking up</li>
+<li>[x] POS keeps receiving new orders after a dropped connection (it used to stop until the page was reloaded)</li>
+<li>[x] The 5-minute &quot;Order Reminder&quot; setting is removed (replaced by real-time notifications)</li>
+<li>[ ] Manual check on staging: autoplay, screen off and iPad behaviour</li>
+<li><a href="https://github.com/Maffiaco/sicily/pull/4072">PR 4072</a> · <a href="https://github.com/Maffiaco/caravan/pull/3188">PR 3188</a></li>
+</ul>
+<h3>[TP] <a href="https://deliany.youtrack.cloud/issue/DELIANY-3472">DELIANY-3472</a> Reservation form: clean up dine-in type field and review Vietnamese copy</h3>
+<ul>
+<li>[x] Removed the &quot;Dine-In Type&quot; field from the Back Office reservation form, dine-in bookings are saved as bookings; copy reviewed (&quot;Hình thức đặt chỗ&quot;: &quot;Đặt bàn&quot; / &quot;Đặt tiệc&quot;)</li>
+<li>[x] New two-column booking form from Figma with a booking summary; table select only shows free tables (&quot;N tables left at HH:mm&quot;)</li>
+<li>[x] When fully booked: suggested other times and &quot;Join the waitlist&quot;</li>
+<li>[x] Optional &quot;Add items&quot; to send a pre-order quotation with the booking</li>
+<li>[x] Booking with an existing contact no longer fails with &quot;invalid email&quot;; new guests keep all their details</li>
+<li>[ ] Backend for availability / pre-order and contact owner still in review</li>
+<li><a href="https://github.com/Maffiaco/sicily/pull/4071">PR 4071</a> · <a href="https://github.com/Maffiaco/caravan/pull/3197">PR 3197</a></li>
+</ul>
+<h3>[TP] <a href="https://deliany.youtrack.cloud/issue/DELIANY-3474">DELIANY-3474</a> [POS] Show product subtotal amount in Order Details screen &amp; Order Create/Edit screen</h3>
+<ul>
+<li>[x] Each product / combo line shows its total, the unit price when quantity &gt; 1, and is struck through when voided</li>
+<li><a href="https://github.com/Maffiaco/sicily/pull/4070">PR 4070</a></li>
+</ul>
+<h3>[TP] <a href="https://deliany.youtrack.cloud/issue/DELIANY-3461">DELIANY-3461</a> <a href="https://deliany.youtrack.cloud/issue/DELIANY-3466">DELIANY-3466</a> Storefront landing pages: villariva.vn and zumwhere.vn</h3>
+<ul>
+<li>[x] Simpler page editor: one save status and one side panel, more room for the page; fixed main colour and cover photo settings that did nothing</li>
+<li>[x] Back Office can manage storefront pages again (page API restored)</li>
+<li>[ ] Free-form header / footer builder: any item in any row or column, social links list with link check, collapsible and resizable editor panel (in review)</li>
+<li>[ ] villariva.vn and zumwhere.vn landing pages in QA</li>
+<li><a href="https://github.com/Maffiaco/sicily/pull/4063">PR 4063</a> · <a href="https://github.com/Maffiaco/sicily/pull/4102">PR 4102</a> · <a href="https://github.com/Maffiaco/caravan/pull/3203">PR 3203</a></li>
+</ul>
+<h3>[TP] Invoice templates v2: printing fixes</h3>
+<ul>
+<li>[x] Bills over several pages (A4 / A5) keep the top and bottom margins on every page</li>
+<li>[x] New footer block (wifi, thank-you note…) printed on every page or on the last page only</li>
+<li>[x] Logo block prints the uploaded image (brand / location logo options did not print anything)</li>
+<li>[x] Back Office contract bills show the unit column; amount in words is written out on English bills</li>
+<li><a href="https://github.com/Maffiaco/sicily/pull/4058">PR 4058</a> · <a href="https://github.com/Maffiaco/caravan/pull/3183">PR 3183</a> · <a href="https://github.com/Maffiaco/sicily/pull/4057">PR 4057</a> · <a href="https://github.com/Maffiaco/sicily/pull/4056">PR 4056</a></li>
+</ul>
 
     </div>
   </body>
